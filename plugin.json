@@ -1,0 +1,14 @@
+{
+  "name": "Jellyfin",
+  "version": "1.0.0",
+  "description": "Browse, play and download the music on your own Jellyfin server.",
+  "apiVersion": "0.2.1",
+  "author": "durkimat",
+  "capabilities": ["persistent_storage", "network_requests", "webview"],
+  "cookieDomains": [],
+  "abilities": ["metadata", "audio", "lyrics", "scrobble"],
+  "contact": "",
+  "repository": "https://github.com/durkimat/spotube-plugin-jellyfin",
+  "bugs": "https://github.com/durkimat/spotube-plugin-jellyfin/issues",
+  "license": "AGPL-3.0-or-later"
+}
